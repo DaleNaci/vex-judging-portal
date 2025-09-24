@@ -1,0 +1,50 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# --- Virtual environment ---
+venv/
+ENV/
+.venv/
+env/
+env.bak/
+
+# --- IDE / Editor junk ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Logs & databases ---
+*.log
+*.sqlite3
+*.db
+
+# --- Byte-compiled / cache ---
+*.egg
+*.egg-info/
+.eggs/
+dist/
+build/
+*.manifest
+*.spec
+
+# --- Environment & secrets ---
+.env
+*.env
+.env.*
+
+# --- Testing ---
+.coverage
+htmlcov/
+.tox/
+.nox/
+.cache/
+.pytest_cache/
+
+# --- OS-specific ---
+.DS_Store
+Thumbs.db
